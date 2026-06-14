@@ -1,0 +1,13 @@
+# Secrets — NEVER commit these
+.env
+credentials.json
+token.json
+
+# Generated schedules
+schedule_*.txt
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
